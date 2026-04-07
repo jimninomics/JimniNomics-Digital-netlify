@@ -1,0 +1,1584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta Tags -->
+  <title>JimniNomics Digital | SEO, Web Development & Automation Agency in Lagos, Nigeria</title>
+  <meta name="description" content="JimniNomics Digital is a Lagos-based digital agency offering SEO services, web development, automation & AI solutions, and WordPress development to help businesses grow online." />
+  <meta name="keywords" content="SEO agency Lagos, web development Nigeria, digital marketing Lagos, WordPress development, automation Python, SEO services Nigeria, organic traffic Lagos, JimniNomics Digital" />
+  <meta name="author" content="JimniNomics Digital" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://jimninomic.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="JimniNomics Digital | SEO & Web Development Agency Lagos" />
+  <meta property="og:description" content="We help Nigerian businesses rank higher, grow faster, and run smarter — with proven SEO, web development, and automation solutions." />
+  <meta property="og:url" content="https://jimninomic.com/" />
+  <meta property="og:site_name" content="JimniNomics Digital" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="JimniNomics Digital | SEO & Web Development Agency Lagos" />
+  <meta name="twitter:description" content="Rank higher. Grow faster. Work smarter. Lagos-based digital agency for ambitious businesses." />
+
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "JimniNomics Digital",
+    "url": "https://jimninomic.com",
+    "telephone": "+2347049832192",
+    "email": "info@jimninomic.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "11 Surulere St",
+      "addressLocality": "Oworosoki, Ikeja",
+      "postalCode": "105102",
+      "addressRegion": "Lagos",
+      "addressCountry": "NG"
+    },
+    "description": "Lagos-based digital agency offering SEO, web development, automation, and digital marketing services.",
+    "sameAs": [
+      "https://web.facebook.com/profile.php?id=61559973982942",
+      "https://www.linkedin.com/in/jimni-nomics-a62088325",
+      "https://www.instagram.com/jimninomics/",
+      "https://x.com/JimniNomics"
+    ]
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink: #0a0a0f;
+      --ink-soft: #1c1c28;
+      --paper: #f5f2ec;
+      --paper-warm: #ede9e0;
+      --accent: #d4530a;
+      --accent-light: #f06c2a;
+      --gold: #c9a84c;
+      --muted: #6b6b7a;
+      --border: rgba(10,10,15,0.1);
+      --ff-head: 'Syne', sans-serif;
+      --ff-body: 'DM Sans', sans-serif;
+      --max: 1180px;
+      --radius: 4px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--ff-body);
+      background: var(--paper);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ─── NOISE TEXTURE OVERLAY ─── */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 9999;
+      opacity: 0.4;
+    }
+
+    /* ─── NAVIGATION ─── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.2rem 2.5rem;
+      background: rgba(245,242,236,0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      transition: box-shadow 0.3s;
+    }
+    nav.scrolled { box-shadow: 0 2px 20px rgba(10,10,15,0.08); }
+
+    .nav-logo {
+      font-family: var(--ff-head);
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .nav-logo span { color: var(--accent); }
+
+    .nav-links {
+      display: flex;
+      gap: 2.2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      font-family: var(--ff-body);
+      font-size: 0.88rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--ink); }
+
+    .nav-cta {
+      background: var(--ink);
+      color: var(--paper) !important;
+      padding: 0.55rem 1.3rem;
+      border-radius: var(--radius);
+      font-size: 0.82rem !important;
+      letter-spacing: 0.06em !important;
+      transition: background 0.2s !important;
+    }
+    .nav-cta:hover { background: var(--accent) !important; color: white !important; }
+
+    /* Hamburger */
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+    .hamburger span { display: block; width: 24px; height: 2px; background: var(--ink); transition: all 0.3s; }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 64px; left: 0; right: 0;
+      background: var(--paper);
+      border-bottom: 1px solid var(--border);
+      padding: 1.5rem 2rem;
+      z-index: 99;
+      flex-direction: column;
+      gap: 1.2rem;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a { font-family: var(--ff-body); font-size: 1rem; font-weight: 500; color: var(--ink); text-decoration: none; }
+
+    /* ─── HERO ─── */
+    .hero {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      padding-top: 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-left {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 6rem 2.5rem 6rem 5rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 2rem;
+      padding: 0.4rem 0.9rem;
+      border: 1px solid rgba(212,83,10,0.3);
+      border-radius: 50px;
+      width: fit-content;
+    }
+    .hero-tag::before { content: '●'; font-size: 0.5rem; }
+
+    .hero-title {
+      font-family: var(--ff-head);
+      font-size: clamp(2.8rem, 5vw, 4.5rem);
+      font-weight: 800;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+      margin-bottom: 1.5rem;
+    }
+    .hero-title em {
+      font-style: normal;
+      color: var(--accent);
+      position: relative;
+    }
+    .hero-title em::after {
+      content: '';
+      position: absolute;
+      bottom: 4px;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--accent);
+      opacity: 0.3;
+    }
+
+    .hero-desc {
+      font-size: 1.05rem;
+      color: var(--muted);
+      max-width: 460px;
+      margin-bottom: 2.5rem;
+      font-weight: 300;
+      line-height: 1.75;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 3.5rem;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--accent);
+      color: white;
+      padding: 0.85rem 1.8rem;
+      border-radius: var(--radius);
+      font-family: var(--ff-body);
+      font-size: 0.9rem;
+      font-weight: 500;
+      text-decoration: none;
+      letter-spacing: 0.02em;
+      transition: all 0.25s;
+      border: 2px solid var(--accent);
+    }
+    .btn-primary:hover {
+      background: transparent;
+      color: var(--accent);
+    }
+    .btn-primary svg { transition: transform 0.25s; }
+    .btn-primary:hover svg { transform: translateX(4px); }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: transparent;
+      color: var(--ink);
+      padding: 0.85rem 1.8rem;
+      border-radius: var(--radius);
+      font-family: var(--ff-body);
+      font-size: 0.9rem;
+      font-weight: 500;
+      text-decoration: none;
+      letter-spacing: 0.02em;
+      border: 2px solid var(--border);
+      transition: all 0.25s;
+    }
+    .btn-secondary:hover { border-color: var(--ink); }
+
+    .hero-stats {
+      display: flex;
+      gap: 2.5rem;
+    }
+    .stat-item { display: flex; flex-direction: column; gap: 0.2rem; }
+    .stat-num {
+      font-family: var(--ff-head);
+      font-size: 1.9rem;
+      font-weight: 800;
+      color: var(--ink);
+      letter-spacing: -0.03em;
+    }
+    .stat-label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+
+    /* Hero Right */
+    .hero-right {
+      position: relative;
+      overflow: hidden;
+      background: var(--ink-soft);
+    }
+    .hero-right-inner {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 4rem 3rem;
+      gap: 1.2rem;
+    }
+
+    .hero-card {
+      background: rgba(245,242,236,0.06);
+      border: 1px solid rgba(245,242,236,0.1);
+      border-radius: 8px;
+      padding: 1.4rem 1.6rem;
+      backdrop-filter: blur(8px);
+      opacity: 0;
+      transform: translateX(30px);
+      animation: slideIn 0.6s forwards;
+    }
+    .hero-card:nth-child(1) { animation-delay: 0.3s; }
+    .hero-card:nth-child(2) { animation-delay: 0.5s; }
+    .hero-card:nth-child(3) { animation-delay: 0.7s; }
+
+    @keyframes slideIn {
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    .hero-card-icon {
+      font-size: 1.4rem;
+      margin-bottom: 0.6rem;
+    }
+    .hero-card-title {
+      font-family: var(--ff-head);
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--paper);
+      margin-bottom: 0.3rem;
+    }
+    .hero-card-desc {
+      font-size: 0.8rem;
+      color: rgba(245,242,236,0.5);
+      line-height: 1.5;
+    }
+
+    /* decorative grid */
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(rgba(245,242,236,0.04) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(245,242,236,0.04) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+    .hero-glow {
+      position: absolute;
+      width: 400px; height: 400px;
+      background: radial-gradient(circle, rgba(212,83,10,0.15) 0%, transparent 70%);
+      top: 50%; left: 50%;
+      transform: translate(-50%,-50%);
+      pointer-events: none;
+    }
+
+    /* scroll indicator */
+    .scroll-hint {
+      position: absolute;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.4rem;
+      color: var(--muted);
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      z-index: 5;
+    }
+    .scroll-dot {
+      width: 1px;
+      height: 40px;
+      background: linear-gradient(to bottom, var(--accent), transparent);
+      animation: scrollPulse 2s infinite;
+    }
+    @keyframes scrollPulse { 0%,100%{opacity:0.3} 50%{opacity:1} }
+
+    /* ─── SECTIONS ─── */
+    section { padding: 6rem 2rem; }
+    .container { max-width: var(--max); margin: 0 auto; }
+
+    /* Section header */
+    .section-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.8rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .section-label::before { content: ''; display: block; width: 24px; height: 1px; background: var(--accent); }
+
+    .section-title {
+      font-family: var(--ff-head);
+      font-size: clamp(1.9rem, 3.5vw, 2.8rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      line-height: 1.1;
+      margin-bottom: 1rem;
+    }
+
+    .section-desc {
+      font-size: 1rem;
+      color: var(--muted);
+      font-weight: 300;
+      max-width: 540px;
+      line-height: 1.75;
+    }
+
+    /* ─── TICKER ─── */
+    .ticker-wrap {
+      background: var(--ink);
+      padding: 1rem 0;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+    .ticker {
+      display: inline-flex;
+      gap: 3rem;
+      animation: ticker 25s linear infinite;
+    }
+    .ticker-item {
+      font-family: var(--ff-head);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(245,242,236,0.4);
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .ticker-item::after { content: '✦'; color: var(--accent); font-size: 0.6rem; }
+    @keyframes ticker { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+
+    /* ─── ABOUT ─── */
+    #about {
+      background: var(--paper-warm);
+    }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+    .about-visual {
+      position: relative;
+    }
+    .about-img-box {
+      background: var(--ink-soft);
+      border-radius: 8px;
+      aspect-ratio: 4/3;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .about-img-grid {
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(rgba(245,242,236,0.04) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(245,242,236,0.04) 1px, transparent 1px);
+      background-size: 30px 30px;
+    }
+    .about-badge {
+      position: absolute;
+      bottom: -1.5rem;
+      right: -1.5rem;
+      background: var(--accent);
+      color: white;
+      border-radius: 50%;
+      width: 110px;
+      height: 110px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--ff-head);
+      font-weight: 800;
+      line-height: 1;
+    }
+    .about-badge .big { font-size: 1.9rem; }
+    .about-badge .small { font-size: 0.65rem; text-align: center; opacity: 0.85; }
+
+    .about-visual-label {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%,-50%);
+      text-align: center;
+    }
+    .about-visual-label span {
+      font-family: var(--ff-head);
+      font-size: 3rem;
+      font-weight: 800;
+      color: rgba(245,242,236,0.08);
+      letter-spacing: -0.04em;
+    }
+
+    .about-content { display: flex; flex-direction: column; gap: 1.5rem; }
+    .about-list { list-style: none; display: flex; flex-direction: column; gap: 0.8rem; margin-top: 0.5rem; }
+    .about-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.8rem;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+    .about-list li::before {
+      content: '→';
+      color: var(--accent);
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* ─── SERVICES ─── */
+    #services { background: var(--paper); }
+    .services-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 4rem;
+      gap: 2rem;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .service-card {
+      background: var(--paper);
+      padding: 2.5rem;
+      position: relative;
+      transition: background 0.3s;
+      cursor: default;
+    }
+    .service-card:hover { background: var(--paper-warm); }
+
+    .service-num {
+      font-family: var(--ff-head);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      opacity: 0.6;
+      margin-bottom: 1.5rem;
+    }
+
+    .service-icon {
+      width: 48px; height: 48px;
+      border-radius: 50%;
+      background: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.2rem;
+      font-size: 1.3rem;
+      transition: background 0.3s;
+    }
+    .service-card:hover .service-icon { background: var(--accent); }
+
+    .service-title {
+      font-family: var(--ff-head);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 0.8rem;
+      letter-spacing: -0.01em;
+    }
+
+    .service-desc {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.7;
+      margin-bottom: 1.5rem;
+    }
+
+    .service-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .service-tag {
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      padding: 0.25rem 0.6rem;
+      border-radius: 50px;
+      background: rgba(10,10,15,0.06);
+      color: var(--muted);
+    }
+
+    .service-arrow {
+      position: absolute;
+      top: 2rem; right: 2rem;
+      width: 36px; height: 36px;
+      border: 1px solid var(--border);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 0.8rem;
+      transition: all 0.3s;
+    }
+    .service-card:hover .service-arrow {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: white;
+    }
+
+    /* ─── PROCESS ─── */
+    #process { background: var(--ink); color: var(--paper); }
+    #process .section-title { color: var(--paper); }
+    #process .section-desc { color: rgba(245,242,236,0.5); }
+
+    .process-steps {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 0;
+      margin-top: 4rem;
+      position: relative;
+    }
+    .process-steps::before {
+      content: '';
+      position: absolute;
+      top: 28px;
+      left: 10%;
+      right: 10%;
+      height: 1px;
+      background: rgba(245,242,236,0.1);
+    }
+
+    .process-step {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 1.2rem;
+      padding: 0 1rem;
+    }
+
+    .step-circle {
+      width: 56px; height: 56px;
+      border-radius: 50%;
+      border: 1px solid rgba(245,242,236,0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--ff-head);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      position: relative;
+      background: var(--ink);
+      z-index: 1;
+      transition: all 0.3s;
+    }
+    .process-step:hover .step-circle {
+      background: var(--accent);
+      color: white;
+      border-color: var(--accent);
+    }
+
+    .step-name {
+      font-family: var(--ff-head);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--paper);
+    }
+    .step-desc {
+      font-size: 0.78rem;
+      color: rgba(245,242,236,0.4);
+      line-height: 1.6;
+    }
+
+    /* ─── WHY US ─── */
+    #why { background: var(--paper-warm); }
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .why-list { display: flex; flex-direction: column; gap: 1rem; margin-top: 2rem; }
+    .why-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1.2rem;
+      padding: 1.2rem;
+      border-radius: 8px;
+      transition: background 0.2s;
+    }
+    .why-item:hover { background: rgba(10,10,15,0.04); }
+    .why-item-icon {
+      width: 44px; height: 44px;
+      border-radius: 8px;
+      background: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 1.1rem;
+    }
+    .why-item-content {}
+    .why-item-title { font-family: var(--ff-head); font-weight: 700; font-size: 0.95rem; color: var(--ink); margin-bottom: 0.3rem; }
+    .why-item-desc { font-size: 0.87rem; color: var(--muted); line-height: 1.6; }
+
+    .why-right {
+      background: var(--ink);
+      border-radius: 8px;
+      padding: 3rem;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+    .why-right-title {
+      font-family: var(--ff-head);
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--paper);
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+    .metric-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    .metric-item { display: flex; flex-direction: column; gap: 0.3rem; }
+    .metric-num {
+      font-family: var(--ff-head);
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--accent);
+      letter-spacing: -0.04em;
+    }
+    .metric-label { font-size: 0.8rem; color: rgba(245,242,236,0.5); line-height: 1.4; }
+
+    .why-cta-text { font-size: 0.85rem; color: rgba(245,242,236,0.4); }
+
+    /* ─── CTA BAND ─── */
+    #cta-band {
+      background: var(--accent);
+      padding: 5rem 2rem;
+    }
+    .cta-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 2rem;
+    }
+    .cta-text { max-width: 600px; }
+    .cta-headline {
+      font-family: var(--ff-head);
+      font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+      font-weight: 800;
+      color: white;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      margin-bottom: 0.8rem;
+    }
+    .cta-sub { font-size: 1rem; color: rgba(255,255,255,0.7); font-weight: 300; }
+    .btn-white {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: white;
+      color: var(--accent);
+      padding: 0.95rem 2rem;
+      border-radius: var(--radius);
+      font-family: var(--ff-body);
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: all 0.25s;
+      border: 2px solid white;
+    }
+    .btn-white:hover { background: transparent; color: white; }
+
+    /* ─── CONTACT ─── */
+    #contact { background: var(--paper); }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 5rem;
+      align-items: start;
+    }
+    .contact-info { display: flex; flex-direction: column; gap: 2rem; }
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+    .contact-item-icon {
+      width: 44px; height: 44px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+    .contact-item-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 0.3rem; font-weight: 600; }
+    .contact-item-value { font-size: 0.95rem; color: var(--ink); font-weight: 500; }
+    .contact-item-value a { color: inherit; text-decoration: none; }
+    .contact-item-value a:hover { color: var(--accent); }
+
+    /* Form */
+    .contact-form { display: flex; flex-direction: column; gap: 1.2rem; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+    .form-group { display: flex; flex-direction: column; gap: 0.4rem; }
+    .form-group label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      font-family: var(--ff-body);
+      font-size: 0.95rem;
+      color: var(--ink);
+      background: var(--paper-warm);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.85rem 1rem;
+      outline: none;
+      transition: border-color 0.2s;
+      width: 100%;
+    }
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus { border-color: var(--accent); }
+    .form-group textarea { resize: vertical; min-height: 130px; }
+
+    .form-submit {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--ink);
+      color: var(--paper);
+      padding: 0.95rem 2rem;
+      border-radius: var(--radius);
+      font-family: var(--ff-body);
+      font-size: 0.9rem;
+      font-weight: 500;
+      border: 2px solid var(--ink);
+      cursor: pointer;
+      transition: all 0.25s;
+      width: fit-content;
+    }
+    .form-submit:hover { background: var(--accent); border-color: var(--accent); }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: var(--ink);
+      color: var(--paper);
+      padding: 4rem 2rem 2rem;
+    }
+    .footer-top {
+      max-width: var(--max);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 3rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid rgba(245,242,236,0.08);
+    }
+    .footer-brand .brand-name {
+      font-family: var(--ff-head);
+      font-size: 1.2rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.8rem;
+    }
+    .footer-brand .brand-name span { color: var(--accent); }
+    .footer-brand p { font-size: 0.85rem; color: rgba(245,242,236,0.45); line-height: 1.7; max-width: 240px; margin-bottom: 1.5rem; }
+
+    .social-links { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+    .social-link {
+      width: 34px; height: 34px;
+      border-radius: 6px;
+      border: 1px solid rgba(245,242,236,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(245,242,236,0.5);
+      text-decoration: none;
+      font-size: 0.7rem;
+      font-weight: 700;
+      transition: all 0.2s;
+      letter-spacing: 0;
+    }
+    .social-link:hover { background: var(--accent); border-color: var(--accent); color: white; }
+
+    .footer-col h4 {
+      font-family: var(--ff-head);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(245,242,236,0.4);
+      margin-bottom: 1.2rem;
+    }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.7rem; }
+    .footer-col ul a {
+      font-size: 0.87rem;
+      color: rgba(245,242,236,0.6);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .footer-col ul a:hover { color: var(--paper); }
+
+    .footer-bottom {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding-top: 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .footer-bottom p { font-size: 0.78rem; color: rgba(245,242,236,0.3); }
+    .footer-bottom a { color: rgba(245,242,236,0.5); text-decoration: none; }
+    .footer-bottom a:hover { color: var(--paper); }
+
+    /* ─── ANIMATIONS ─── */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 900px) {
+      nav { padding: 1rem 1.5rem; }
+      .nav-links, .nav-links + a { display: none; }
+      .hamburger { display: flex; }
+
+      .hero { grid-template-columns: 1fr; min-height: auto; }
+      .hero-left { padding: 5rem 1.5rem 3rem; }
+      .hero-right { min-height: 380px; }
+      .hero-right-inner { padding: 2rem 1.5rem; gap: 0.8rem; }
+
+      .about-grid { grid-template-columns: 1fr; gap: 3rem; }
+      .services-grid { grid-template-columns: 1fr; }
+      .services-header { flex-direction: column; align-items: flex-start; }
+      .process-steps { grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+      .process-steps::before { display: none; }
+      .why-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+      .form-row { grid-template-columns: 1fr; }
+      .footer-top { grid-template-columns: 1fr 1fr; }
+      .cta-inner { flex-direction: column; text-align: center; }
+    }
+
+    @media (max-width: 600px) {
+      section { padding: 4rem 1.2rem; }
+      .hero-left { padding: 4.5rem 1.2rem 2.5rem; }
+      .hero-stats { gap: 1.5rem; }
+      .process-steps { grid-template-columns: repeat(2, 1fr); }
+      .footer-top { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .metric-grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <a href="#" class="nav-logo">Jimni<span>Nomics</span> Digital</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="tel:+2347049832192" class="nav-cta">Call Us</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" onclick="closeMobile()">About</a>
+    <a href="#services" onclick="closeMobile()">Services</a>
+    <a href="#process" onclick="closeMobile()">Process</a>
+    <a href="#why" onclick="closeMobile()">Why Us</a>
+    <a href="#contact" onclick="closeMobile()">Contact</a>
+    <a href="tel:+2347049832192" style="color:var(--accent);font-weight:700;">📞 +234 704 983 2192</a>
+  </div>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="home">
+    <div class="hero-left">
+      <div class="hero-tag">Lagos Digital Agency</div>
+      <h1 class="hero-title">
+        Grow Your Business<br>With <em>Smart</em><br>Digital Solutions
+      </h1>
+      <p class="hero-desc">
+        JimniNomics Digital helps Nigerian businesses rank higher on Google, build powerful websites, and automate operations — so you can focus on what matters most: growing your business.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">
+          Get a Free Consultation
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#services" class="btn-secondary">Explore Services</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num">50+</span>
+          <span class="stat-label">Projects Done</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">4+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">98%</span>
+          <span class="stat-label">Client Satisfaction</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-grid"></div>
+      <div class="hero-glow"></div>
+      <div class="hero-right-inner">
+        <div class="hero-card">
+          <div class="hero-card-icon">🔍</div>
+          <div class="hero-card-title">SEO & Organic Growth</div>
+          <div class="hero-card-desc">Rank on page one for keywords your customers actually search for.</div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-icon">💻</div>
+          <div class="hero-card-title">Web Design & Development</div>
+          <div class="hero-card-desc">Fast, scalable websites built to convert visitors into clients.</div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-icon">⚙️</div>
+          <div class="hero-card-title">Automation & AI Solutions</div>
+          <div class="hero-card-desc">Save hours every week with custom Python bots and workflows.</div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-dot"></div>
+      Scroll
+    </div>
+  </section>
+
+  <!-- Ticker -->
+  <div class="ticker-wrap" aria-hidden="true">
+    <div class="ticker">
+      <span class="ticker-item">SEO Services Lagos</span>
+      <span class="ticker-item">Web Development Nigeria</span>
+      <span class="ticker-item">Automation & AI</span>
+      <span class="ticker-item">WordPress Optimization</span>
+      <span class="ticker-item">Organic Traffic Growth</span>
+      <span class="ticker-item">Digital Marketing</span>
+      <span class="ticker-item">Custom Web Apps</span>
+      <span class="ticker-item">Technical SEO</span>
+      <!-- duplicate for seamless loop -->
+      <span class="ticker-item">SEO Services Lagos</span>
+      <span class="ticker-item">Web Development Nigeria</span>
+      <span class="ticker-item">Automation & AI</span>
+      <span class="ticker-item">WordPress Optimization</span>
+      <span class="ticker-item">Organic Traffic Growth</span>
+      <span class="ticker-item">Digital Marketing</span>
+      <span class="ticker-item">Custom Web Apps</span>
+      <span class="ticker-item">Technical SEO</span>
+    </div>
+  </div>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-img-box">
+            <div class="about-img-grid"></div>
+            <div class="about-visual-label">
+              <span>JND</span>
+            </div>
+          </div>
+          <div class="about-badge">
+            <span class="big">★★★★★</span>
+            <span class="small">Top Rated<br>Agency</span>
+          </div>
+        </div>
+        <div class="about-content fade-up">
+          <div>
+            <div class="section-label">Who We Are</div>
+            <h2 class="section-title">A Digital Agency That Gets Results</h2>
+          </div>
+          <p style="color:var(--muted);font-size:1rem;font-weight:300;line-height:1.8;">
+            We are JimniNomics Digital — a Lagos-based digital agency on a mission to help businesses across Nigeria and Africa build a stronger online presence. We combine development expertise with data-driven digital marketing to deliver solutions that actually move the needle.
+          </p>
+          <p style="color:var(--muted);font-size:1rem;font-weight:300;line-height:1.8;">
+            Whether you're a startup trying to get noticed or an established business wanting to scale, we build the digital infrastructure that drives real growth — from SEO and web development to automation and ongoing support.
+          </p>
+          <ul class="about-list">
+            <li>Full-stack expertise across frontend, backend, and SEO</li>
+            <li>Performance-first approach on every project we take on</li>
+            <li>Clean, modern code that scales with your business</li>
+            <li>Transparent communication and on-time delivery</li>
+            <li>Solutions designed around your specific goals</li>
+          </ul>
+          <div>
+            <a href="#contact" class="btn-primary" style="margin-top:0.5rem;">
+              Work With Us
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SERVICES ═══ -->
+  <section id="services">
+    <div class="container">
+      <div class="services-header">
+        <div class="fade-up">
+          <div class="section-label">What We Do</div>
+          <h2 class="section-title">Services Designed<br>to Drive Growth</h2>
+        </div>
+        <p class="section-desc fade-up" style="margin:0;">
+          From getting you found on Google to building the tools that run your business — we cover the full digital stack.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <!-- SEO -->
+        <div class="service-card fade-up">
+          <div class="service-num">01</div>
+          <div class="service-arrow">↗</div>
+          <div class="service-icon">🔍</div>
+          <h3 class="service-title">SEO & Digital Marketing</h3>
+          <p class="service-desc">
+            Struggling to show up on Google? We build and execute SEO strategies that get your business ranking for the keywords your ideal customers are searching. From technical audits and on-page optimization to link building and content strategy — we make organic growth sustainable and measurable.
+          </p>
+          <div class="service-tags">
+            <span class="service-tag">Technical SEO</span>
+            <span class="service-tag">On-Page SEO</span>
+            <span class="service-tag">Link Building</span>
+            <span class="service-tag">Local SEO</span>
+            <span class="service-tag">Content Strategy</span>
+          </div>
+        </div>
+
+        <!-- Automation -->
+        <div class="service-card fade-up">
+          <div class="service-num">02</div>
+          <div class="service-arrow">↗</div>
+          <div class="service-icon">⚙️</div>
+          <h3 class="service-title">Automation & AI Solutions</h3>
+          <p class="service-desc">
+            Stop wasting time on repetitive tasks. We design and build custom automation systems using Python, AI tools, and modern APIs — from data scraping and workflow automation to intelligent bots that handle tasks your team shouldn't have to. Smarter operations, lower overhead.
+          </p>
+          <div class="service-tags">
+            <span class="service-tag">Python Scripting</span>
+            <span class="service-tag">Web Scraping</span>
+            <span class="service-tag">AI Integration</span>
+            <span class="service-tag">Workflow Bots</span>
+            <span class="service-tag">Data Pipelines</span>
+          </div>
+        </div>
+
+        <!-- Development -->
+        <div class="service-card fade-up">
+          <div class="service-num">03</div>
+          <div class="service-arrow">↗</div>
+          <div class="service-icon">💻</div>
+          <h3 class="service-title">Web Design & Development</h3>
+          <p class="service-desc">
+            Your website is often the first impression — make it count. We design and build modern, high-performance websites and web applications tailored to your brand and business goals. Fast load times, mobile-first design, and a user experience that turns visitors into customers.
+          </p>
+          <div class="service-tags">
+            <span class="service-tag">Custom Websites</span>
+            <span class="service-tag">WordPress</span>
+            <span class="service-tag">Web Apps</span>
+            <span class="service-tag">UI/UX Design</span>
+            <span class="service-tag">E-Commerce</span>
+          </div>
+        </div>
+
+        <!-- Maintenance -->
+        <div class="service-card fade-up">
+          <div class="service-num">04</div>
+          <div class="service-arrow">↗</div>
+          <div class="service-icon">🛡️</div>
+          <h3 class="service-title">Website Maintenance & Support</h3>
+          <p class="service-desc">
+            Launching a website is just the beginning. We provide ongoing maintenance, performance monitoring, security updates, and technical support so your site stays fast, secure, and fully operational. Think of us as your dedicated technical team — always on call.
+          </p>
+          <div class="service-tags">
+            <span class="service-tag">Security Updates</span>
+            <span class="service-tag">Performance Monitoring</span>
+            <span class="service-tag">Plugin Updates</span>
+            <span class="service-tag">Technical Support</span>
+            <span class="service-tag">Backups</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PROCESS ═══ -->
+  <section id="process">
+    <div class="container">
+      <div style="text-align:center;max-width:560px;margin:0 auto;" class="fade-up">
+        <div class="section-label" style="justify-content:center;">How We Work</div>
+        <h2 class="section-title">Our Proven 5-Step Process</h2>
+        <p class="section-desc" style="margin:0 auto;">
+          Every project follows a clear, collaborative process — so you always know what's happening and what comes next.
+        </p>
+      </div>
+      <div class="process-steps">
+        <div class="process-step fade-up">
+          <div class="step-circle">01</div>
+          <div class="step-name">Discovery</div>
+          <div class="step-desc">We learn your goals, audience, and competitive landscape in depth.</div>
+        </div>
+        <div class="process-step fade-up">
+          <div class="step-circle">02</div>
+          <div class="step-name">Planning</div>
+          <div class="step-desc">We define the strategy, timeline, and technical roadmap together.</div>
+        </div>
+        <div class="process-step fade-up">
+          <div class="step-circle">03</div>
+          <div class="step-name">Build</div>
+          <div class="step-desc">We develop and implement your solution with precision and care.</div>
+        </div>
+        <div class="process-step fade-up">
+          <div class="step-circle">04</div>
+          <div class="step-name">Optimize</div>
+          <div class="step-desc">We test, refine, and improve performance before going live.</div>
+        </div>
+        <div class="process-step fade-up">
+          <div class="step-circle">05</div>
+          <div class="step-name">Support</div>
+          <div class="step-desc">We stay with you — monitoring results and providing ongoing help.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ WHY US ═══ -->
+  <section id="why">
+    <div class="container">
+      <div class="why-grid">
+        <div>
+          <div class="section-label">Why JimniNomics</div>
+          <h2 class="section-title">We Don't Just Deliver Work — We Deliver Results</h2>
+          <div class="why-list">
+            <div class="why-item fade-up">
+              <div class="why-item-icon">🎯</div>
+              <div class="why-item-content">
+                <div class="why-item-title">Goal-First Thinking</div>
+                <div class="why-item-desc">Every decision we make is tied to your business goals — not just best practices for the sake of it.</div>
+              </div>
+            </div>
+            <div class="why-item fade-up">
+              <div class="why-item-icon">📊</div>
+              <div class="why-item-content">
+                <div class="why-item-title">Data-Driven Approach</div>
+                <div class="why-item-desc">We don't guess. We use real data, analytics, and testing to inform every strategy we run.</div>
+              </div>
+            </div>
+            <div class="why-item fade-up">
+              <div class="why-item-icon">🚀</div>
+              <div class="why-item-content">
+                <div class="why-item-title">Full-Stack Capability</div>
+                <div class="why-item-desc">SEO, development, and automation — all under one roof. No need to manage multiple vendors.</div>
+              </div>
+            </div>
+            <div class="why-item fade-up">
+              <div class="why-item-icon">🤝</div>
+              <div class="why-item-content">
+                <div class="why-item-title">Reliable Communication</div>
+                <div class="why-item-desc">You'll always know what we're working on. We believe in full transparency and on-time delivery.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="why-right fade-up">
+          <div class="why-right-title">Delivering measurable impact for businesses across Lagos and Nigeria</div>
+          <div class="metric-grid">
+            <div class="metric-item">
+              <span class="metric-num">50+</span>
+              <span class="metric-label">Projects successfully completed</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-num">3×</span>
+              <span class="metric-label">Average organic traffic growth for SEO clients</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-num">98%</span>
+              <span class="metric-label">Client satisfaction rate</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-num">24h</span>
+              <span class="metric-label">Average response time on support tickets</span>
+            </div>
+          </div>
+          <p class="why-cta-text">Ready to be our next success story?</p>
+          <a href="#contact" class="btn-primary" style="width:fit-content;">
+            Let's Talk →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CTA BAND ═══ -->
+  <div id="cta-band">
+    <div class="cta-inner">
+      <div class="cta-text">
+        <h2 class="cta-headline">Ready to Grow Your Business Online?</h2>
+        <p class="cta-sub">Let's build something great together. Book a free consultation — no obligation, no pressure.</p>
+      </div>
+      <a href="tel:+2347049832192" class="btn-white">
+        📞 Call Us Now
+      </a>
+    </div>
+  </div>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section id="contact">
+    <div class="container">
+      <div style="margin-bottom:3.5rem;" class="fade-up">
+        <div class="section-label">Get In Touch</div>
+        <h2 class="section-title">Let's Start a Conversation</h2>
+        <p class="section-desc">Have a project in mind? Fill out the form below and we'll get back to you within 24 hours. Or reach us directly — we're always happy to chat.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info fade-up">
+          <div class="contact-item">
+            <div class="contact-item-icon">📞</div>
+            <div>
+              <div class="contact-item-label">Phone / WhatsApp</div>
+              <div class="contact-item-value"><a href="tel:+2347049832192">+234 704 983 2192</a></div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">✉️</div>
+            <div>
+              <div class="contact-item-label">Email (Web)</div>
+              <div class="contact-item-value"><a href="mailto:info@jimninomic.com">info@jimninomic.com</a></div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📧</div>
+            <div>
+              <div class="contact-item-label">Gmail</div>
+              <div class="contact-item-value"><a href="mailto:jimninomics@gmail.com">jimninomics@gmail.com</a></div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div>
+              <div class="contact-item-label">Office Address</div>
+              <div class="contact-item-value">11 Surulere St, Oworosoki,<br>Ikeja 105102, Lagos, Nigeria</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">🌐</div>
+            <div>
+              <div class="contact-item-label">Website</div>
+              <div class="contact-item-value"><a href="https://jimninomic.com" target="_blank" rel="noopener">jimninomic.com</a></div>
+            </div>
+          </div>
+          <!-- Social links -->
+          <div>
+            <div class="contact-item-label" style="margin-bottom:0.8rem;">Follow Us</div>
+            <div class="social-links">
+              <a href="https://web.facebook.com/profile.php?id=61559973982942" target="_blank" rel="noopener" class="social-link" title="Facebook">Fb</a>
+              <a href="https://www.instagram.com/jimninomics/" target="_blank" rel="noopener" class="social-link" title="Instagram">Ig</a>
+              <a href="https://x.com/JimniNomics" target="_blank" rel="noopener" class="social-link" title="X / Twitter">𝕏</a>
+              <a href="https://www.linkedin.com/in/jimni-nomics-a62088325" target="_blank" rel="noopener" class="social-link" title="LinkedIn">Li</a>
+              <a href="https://wa.me/2347049832192" target="_blank" rel="noopener" class="social-link" title="WhatsApp">Wa</a>
+              <a href="https://www.youtube.com/@JimniNomics" target="_blank" rel="noopener" class="social-link" title="YouTube">Yt</a>
+              <a href="https://www.tiktok.com/@jimni.nomics" target="_blank" rel="noopener" class="social-link" title="TikTok">Tt</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form fade-up" name="contact" netlify netlify-honeypot="bot-field" action="/thank-you">
+          <input type="hidden" name="form-name" value="contact" />
+          <p style="display:none;"><label>Don't fill this out: <input name="bot-field" /></label></p>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+234 800 000 0000" />
+            </div>
+            <div class="form-group">
+              <label for="service">Service Needed *</label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Select a service</option>
+                <option>SEO & Digital Marketing</option>
+                <option>Web Design & Development</option>
+                <option>Automation & AI Solutions</option>
+                <option>Website Maintenance & Support</option>
+                <option>Multiple Services</option>
+                <option>Not Sure — Let's Talk</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Tell Us About Your Project *</label>
+            <textarea id="message" name="message" placeholder="Describe your project, goals, timeline, or any questions you have..." required></textarea>
+          </div>
+          <button type="submit" class="form-submit">
+            Send Message
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="brand-name">Jimni<span>Nomics</span> Digital</div>
+        <p>We help Nigerian businesses grow online — with SEO, web development, and automation solutions that deliver real results.</p>
+        <div class="social-links">
+          <a href="https://web.facebook.com/profile.php?id=61559973982942" target="_blank" rel="noopener" class="social-link" title="Facebook">Fb</a>
+          <a href="https://www.instagram.com/jimninomics/" target="_blank" rel="noopener" class="social-link" title="Instagram">Ig</a>
+          <a href="https://x.com/JimniNomics" target="_blank" rel="noopener" class="social-link" title="X">𝕏</a>
+          <a href="https://www.linkedin.com/in/jimni-nomics-a62088325" target="_blank" rel="noopener" class="social-link" title="LinkedIn">Li</a>
+          <a href="https://wa.me/2347049832192" target="_blank" rel="noopener" class="social-link" title="WhatsApp">Wa</a>
+          <a href="https://www.youtube.com/@JimniNomics" target="_blank" rel="noopener" class="social-link" title="YouTube">Yt</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="https://jimninomic.com/portfolio/" target="_blank" rel="noopener">Our Work</a></li>
+          <li><a href="#process">How We Work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">SEO Services</a></li>
+          <li><a href="#services">Web Design</a></li>
+          <li><a href="#services">Web Development</a></li>
+          <li><a href="#services">Automation & AI</a></li>
+          <li><a href="#services">Maintenance & Support</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+2347049832192">+234 704 983 2192</a></li>
+          <li><a href="mailto:info@jimninomic.com">info@jimninomic.com</a></li>
+          <li><a href="mailto:jimninomics@gmail.com">jimninomics@gmail.com</a></li>
+          <li><a href="#">Ikeja, Lagos, Nigeria</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 JimniNomics Digital. All rights reserved. | SEO Agency Lagos, Nigeria</p>
+      <p>Built with ❤️ in Lagos, Nigeria</p>
+    </div>
+  </footer>
+
+  <script>
+    // Navbar scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 30);
+    });
+
+    // Hamburger
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open');
+    });
+    function closeMobile() {
+      hamburger.classList.remove('open');
+      mobileMenu.classList.remove('open');
+    }
+
+    // Scroll animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+    // Stagger fade-up children
+    document.querySelectorAll('.services-grid, .why-list, .process-steps').forEach(parent => {
+      parent.querySelectorAll('.fade-up').forEach((child, i) => {
+        child.style.transitionDelay = `${i * 0.1}s`;
+      });
+    });
+
+    // Smooth anchor scroll on all nav links
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', e => {
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          closeMobile();
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
